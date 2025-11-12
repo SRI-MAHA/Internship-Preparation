@@ -1,0 +1,17 @@
+Supervised Learning
+- Regression Algorithm
+- Classification Algorithm
+
+Regression
+- Linear
+- Logistic
+- Decision Tress
+
+Splitting Criteria
+- Gini Impurity
+- Entropy
+- Mean Squared Error
+
+Unsupervised Learning
+- K- Means Clustering
+- Principal Component Analysis (PCA)
