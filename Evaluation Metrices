@@ -1,0 +1,12 @@
+1. Evaluation Metrices
+   - Regression model  
+   - Classification model
+2. Regression
+   - MSE
+   - RMSE
+   - R-Squared
+3. Classification
+   - Accuracy
+   - Precision
+   - Recall
+   - F1-Score
